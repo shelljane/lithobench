@@ -67,7 +67,7 @@ CUDA_VISIBLE_DEVICES=0 python3 pyilt/curvmulti.py
 Please download the data from
 
 ```
-https://drive.google.com/file/d/1MzYiRRxi8Eu2L6WHCfZ1DtRnjVNOl4vu/view?usp=sharing
+https://pan.baidu.com/s/1c_0hvyMEacfuIJJoPI2_eA?pwd=fgcc
 ```
 
 Put the lithomodels.tar.gz into the work/ directory and unzip it with: 
