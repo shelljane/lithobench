@@ -67,6 +67,12 @@ CUDA_VISIBLE_DEVICES=0 python3 pyilt/curvmulti.py
 Please download the data from
 
 ```
+https://huggingface.co/datasets/shelljone0828/lithobench/tree/main
+```
+
+or
+
+```
 https://pan.baidu.com/s/1c_0hvyMEacfuIJJoPI2_eA?pwd=fgcc
 ```
 
